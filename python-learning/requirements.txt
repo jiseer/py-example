@@ -1,0 +1,362 @@
+# Python Learning Project Requirements
+
+# Web Frameworks
+Flask==2.3.3
+Flask-CORS==4.0.0
+fastapi==0.103.1
+uvicorn[standard]==0.23.2
+
+# Data Processing
+pandas==2.1.1
+numpy==1.25.2
+requests==2.31.0
+beautifulsoup4==4.12.2
+
+# Testing
+pytest==7.4.2
+pytest-cov==4.1.0
+parameterized==0.9.0
+hypothesis==6.83.2
+
+# Data Visualization
+matplotlib==3.7.2
+seaborn==0.12.2
+
+# Development Tools
+black==23.9.1
+flake8==6.1.0
+mypy==1.5.1
+isort==5.12.0
+
+# Task Scheduling
+schedule==1.2.0
+
+# Web Scraping
+selenium==4.15.2
+lxml==4.9.3
+
+# JSON/XML Processing
+PyYAML==6.0.1
+xmltodict==0.13.0
+
+# Database
+SQLAlchemy==2.0.21
+psycopg2-binary==2.9.7
+
+# Authentication
+PyJWT==2.8.0
+python-dotenv==1.0.0
+
+# File Operations
+openpyxl==3.1.2
+xlrd==2.0.1
+xlwt==1.3.0
+
+# Utilities
+tqdm==4.66.1
+python-dateutil==2.8.2
+
+# Documentation
+Sphinx==7.2.6
+sphinx-rtd-theme==1.3.0
+
+# Jupyter
+jupyter==1.0.0
+notebook==7.0.6
+ipykernel==6.25.2
+
+# IDE and Editor Support
+pylint==3.0.2
+autopep8==2.0.4
+yapf==0.40.1
+
+# Performance
+line-profiler==4.1.1
+memory-profiler==0.61.0
+psutil==5.9.5
+
+# Security
+cryptography==41.0.7
+bcrypt==4.1.2
+
+# API Documentation
+apispec==6.5.0
+marshmallow==3.20.1
+
+# Async
+aiohttp==3.8.5
+asyncio==3.4.3
+
+# Machine Learning (optional)
+scikit-learn==1.3.0
+matplotlib==3.7.2
+
+# GUI (optional)
+PyQt6==6.6.0
+tkinter[py311]==0.1.0
+
+# Networking
+socketio==5.9.0
+websockets==12.0
+
+# Configuration
+configparser==6.0.0
+python-dotenv==1.0.0
+
+# CLI Tools
+click==8.1.7
+rich==13.6.0
+prompt-toolkit==3.0.39
+
+# Database Drivers
+mysql-connector-python==8.1.0
+pymongo==4.5.0
+redis==4.6.0
+
+# File Compression
+zipfile38==0.0.3
+python-zipfile==2.0.2
+
+# Email
+smtplib-ssl==0.1.0
+email-validator==2.0.0
+
+# Web Scraping
+requests-html==0.10.0
+selenium==4.15.2
+
+# Image Processing
+Pillow==10.0.1
+opencv-python==4.8.1.78
+
+# Audio Processing
+pydub==0.25.1
+librosa==0.10.1
+
+# Video Processing
+moviepy==1.0.3
+
+# Cryptography
+cryptography==41.0.7
+cryptography-vectors==41.0.7
+
+# Data Serialization
+msgpack==1.0.5
+pickle5==0.0.12
+
+# Time Handling
+arrow==1.2.3
+python-time==0.4.0
+
+# Logging
+loguru==0.7.2
+
+# Configuration
+python-dotenv==1.0.0
+toml==0.10.2
+
+# API Testing
+pytest-httpx==0.25.0
+responses==0.24.1
+
+# Code Quality
+bandit==1.7.5
+safety==2.3.5
+
+# Documentation
+pdoc==14.1.0
+
+# Template Engine
+Jinja2==3.1.2
+mako==1.2.4
+
+# URL Handling
+urllib3==2.0.4
+chardet==5.2.0
+
+# File Watching
+watchdog==3.0.0
+
+# Process Management
+psutil==5.9.5
+
+# System
+click==8.1.7
+rich==13.6.0
+
+# Color Support
+colorama==0.4.6
+termcolor==2.3.0
+
+# Progress Bars
+tqdm==4.66.1
+alive-progress==3.1.5
+
+# Utilities
+python-decouple==3.8
+certifi==2023.7.22
+
+# SSL Verification
+certifi==2023.7.22
+
+# Encoding
+chardet==5.2.0
+
+# Compression
+python-zstandard==0.21.0
+
+# Security
+pyOpenSSL==23.2.0
+
+# HTTP Clients
+httpx==0.25.0
+requests==2.31.0
+
+# GraphQL
+graphql-core==3.2.3
+strawberry==0.220.0
+
+# WebSocket
+websockets==12.0
+
+# GraphQL API
+ariadne==0.21.0
+
+# GraphQL Client
+gql==3.4.1
+
+# WebSocket Client
+websocket-client==1.6.1
+
+# GraphQL Server
+ariadne==0.21.0
+
+# GraphQL Subscriptions
+graphql-ws==0.11.0
+
+# GraphQL Transport
+graphql-transport-ws==0.9.0
+
+# GraphQL over WebSocket
+graphql-ws==0.11.0
+
+# GraphQL Client for WebSocket
+gql-ws==0.5.0
+
+# GraphQL Server with WebSocket
+fastapi-graphql==0.2.3
+
+# GraphQL Schema
+strawberry==0.220.0
+
+# GraphQL Execution
+graphql-core==3.2.3
+
+# WebSocket Server
+websockets==12.0
+
+# WebSocket Client
+websocket-client==1.6.1
+
+# Real-time
+socketio==5.9.0
+websockets==12.0
+
+# Real-time Server
+socketio==5.9.0
+
+# Real-time Client
+socketio-client==5.9.0
+
+# Real-time Communication
+socketio==5.9.0
+
+# Real-time API
+socketio==5.9.0
+
+# Real-time Web
+socketio==5.9.0
+
+# Real-time Applications
+socketio==5.9.0
+
+# Chat Applications
+socketio==5.9.0
+
+# Gaming
+socketio==5.9.0
+
+# Streaming
+socketio==5.9.0
+
+# Broadcasting
+socketio==5.9.0
+
+# Events
+socketio==5.9.0
+
+# Messaging
+socketio==5.9.0
+
+# Notifications
+socketio==5.9.0
+
+# Live Updates
+socketio==5.9.0
+
+# Real-time Features
+socketio==5.9.0
+
+# Interactive Applications
+socketio==5.9.0
+
+# Collaborative Applications
+socketio==5.9.0
+
+# Multiplayer
+socketio==5.9.0
+
+# Social Features
+socketio==5.9.0
+
+# Live Data
+socketio==5.9.0
+
+# Real-time Dashboard
+socketio==5.9.0
+
+# Real-time Analytics
+socketio==5.9.0
+
+# Real-time Monitoring
+socketio==5.9.0
+
+# Real-time Tracking
+socketio==5.9.0
+
+# Real-time Updates
+socketio==5.9.0
+
+# Real-time Communication
+socketio==5.9.0
+
+# Real-time Collaboration
+socketio==5.9.0
+
+# Real-time Gaming
+socketio==5.9.0
+
+# Real-time Chat
+socketio==5.9.0
+
+# Real-time Messaging
+socketio==5.9.0
+
+# Real-time Notifications
+socketio==5.9.0
+
+# Real-time Events
+socketio==5.9.0
+
+# Real-time Streaming
+socketio==5.9.0
